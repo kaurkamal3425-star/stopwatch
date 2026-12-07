@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(0, 0%, 90%);
+    padding: 10px;
+}
+
+#myH1 {
+    font-size: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: hsl(0, 0%, 25%);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border: 5px solid;
+    border-radius: 50px;
+    background-color: white;
+    max-width: 100%;
+}
+
+#display {
+    font-size: 5rem;
+    font-family: monospace;
+    font-weight: bold;
+    color: hsl(0, 0%, 30%);
+    text-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 25px;
+    white-space: nowrap;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#buttons button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    border-radius: 10px;    
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.5s ease;
+}
+
+#startBtn {
+    background-color: hsl(115, 100%, 40%);
+}
+
+#startBtn:hover {
+    background-color: hsl(115, 100%, 30%);
+}
+
+#stopBtn {
+    background-color: hsl(10, 90%, 50%);
+}
+
+#stopBtn:hover {
+    background-color: hsl(10, 90%, 40%);
+}
+
+#resetBtn {
+    background-color: hsl(205, 90%, 60%);
+}
+
+#resetBtn:hover {
+    background-color: hsl(205, 90%, 50%);
+}
+
+/* Below 300px */
+@media (max-width: 299px) {
+
+    #myH1 {
+        font-size: 1.5rem;
+        margin-bottom: 12px;
+    }
+
+    #container {
+        padding: 12px;
+        border-radius: 20px;
+        border-width: 3px;
+    }
+
+    #display {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    #buttons {
+        flex-direction: column;
+    }
+
+    #buttons button {
+        font-size: 0.9rem;
+        min-width: 100px;
+        padding: 7px 12px;
+        margin: 3px;
+    }
+}
+
+
+/* 300px to 480px */
+@media (min-width: 300px) and (max-width: 480px) {
+
+    #myH1 {
+        font-size: 2rem;
+    }
+
+    #container {
+        padding: 18px;
+        border-radius: 30px;
+    }
+
+    #display {
+        font-size: 2.7rem;
+        margin-bottom: 20px;
+    }
+
+    #buttons {
+        gap: 5px;
+    }
+
+    #buttons button {
+        font-size: 1rem;
+        min-width: 85px;
+        padding: 9px 12px;
+        margin: 2px;
+    }
+}
+
+
+/* 481px to 900px */
+@media (min-width: 481px) and (max-width: 900px) {
+
+    #myH1 {
+        font-size: 3rem;
+    }
+
+    #container {
+        padding: 25px;
+    }
+
+    #display {
+        font-size: 4rem;
+    }
+
+    #buttons button {
+        font-size: 1.3rem;
+        min-width: 110px;
+    }
+}
